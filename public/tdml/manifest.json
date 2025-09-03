@@ -1,0 +1,23 @@
+{
+  "tdml_version": "0.1",
+  "dataset": {
+    "id": "road-surface-001",
+    "name": "Road Surface TDML",
+    "crs": "EPSG:4979"
+  },
+  "items": [
+    {
+      "id": "img_0001",
+      "uri": "/data/images/img_0001.jpg",
+      "timestamp": "2025-08-29T11:20:31Z",
+      "geopose": {
+        "position": { "lat": 37.5665, "lon": 126.9780, "h": 32.0 },
+        "orientation": { "quaternion": [0, 0, 0.7071, 0.7071] }
+      },
+      "labels": [
+        { "task": "road_surface", "class": "asphalt" }
+      ],
+      "split": "train"
+    }
+  ]
+}
