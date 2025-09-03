@@ -21,8 +21,14 @@
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+# ignore datasets, models, cache
+*.zip
+*.pkl
 *.pth
 *.h5
-*.zip
-/preprocessed
-/dataset*
+*.geojson
+__pycache__/
+node_modules/
+RTK/
+model/
+public/prediction/
