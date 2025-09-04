@@ -31,5 +31,6 @@ __pycache__/
 node_modules/
 RTK/
 model/
+*.geojson
 public/prediction/
 public/predictions/
