@@ -32,3 +32,4 @@ node_modules/
 RTK/
 model/
 public/prediction/
+public/predictions/
